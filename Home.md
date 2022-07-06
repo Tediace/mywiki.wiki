@@ -9,8 +9,8 @@
 5. At last enter your wiki
 
 ### Noted
-* 1. some-mediawiki must your rename first like user-mediawiki
-* 1. try using sqlite (recommended)
+* some-mediawiki must your rename first like user-mediawiki
+* try using sqlite (recommended)
 
 ### Reference
 [mediawiki doc](https://hub.docker.com/_/mediawiki)
